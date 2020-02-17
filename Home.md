@@ -28,6 +28,8 @@ La aplicación debe garantizar que el token es correcto con la secret key con el
 
 ![https://enmilocalfunciona.io/content/images/2018/01/jwt-workflow.png](https://github.com/giovany79/images/blob/master/ciclovidajwt.png)
 
+imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflow.png
+
 ## Proposito JWT
 - Proteger estructuras de datos
 
