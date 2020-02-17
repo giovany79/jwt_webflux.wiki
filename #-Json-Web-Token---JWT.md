@@ -1,4 +1,3 @@
-# Json Web Token - JWT
 
 Estándar de la industria (RFC7519). Propone utilizar tokens cifrados con las credenciales de autenticación de los usuarios de forma segura en vez de guardar estados con cookies en los servidores. Esta información puede ser verificada y confiable porque está firmada digitalmente.
 
