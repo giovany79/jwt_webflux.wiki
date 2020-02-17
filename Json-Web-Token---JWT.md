@@ -13,7 +13,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4
 Indica el algoritmo y el tipo de token
 ```json
 {
-    "typ": "JWT"
+    "typ": "JWT",
     "alg": "H256"
 }
 ```
