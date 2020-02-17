@@ -17,7 +17,10 @@ Indica el algoritmo y el tipo de token
     "alg": "H256"
 }
 ```
-
+Header codificado en base 64
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+```
 ## Payload
 Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
 - Fecha caducidad token
