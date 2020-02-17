@@ -1,0 +1,44 @@
+# Json Web Token - JWT
+
+Estándar de la industria (RFC7519). Propone utilizar tokens cifrados con las credenciales de autenticación de los usuarios de forma segura en vez de guardar estados con cookies en los servidores. Esta información puede ser verificada y confiable porque está firmada digitalmente.
+
+Los JWT son simplemente una cadena de texto que contiene tres partes codificadas en base 64 separadas por un punto la cual se entrega a los clientes consumidores de nuestras APIs:
+```
+Header.Payload.Firma
+```
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9. eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9. TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ
+```
+
+## Header
+Indica el algoritmo y el tipo de token
+
+## Payload
+Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
+- Fecha caducidad token
+- Fecha creación
+- Identificador de la entidad
+
+## Firma
+Se usa para verificar que el token es válido. Aquí lo importante es el **secret** el cual es el token con el cual firmamos. La firma asegura que el remitente es quién dice ser y que el mensaje no haya sido modificado en el camino
+
+La aplicación debe garantizar que el token es correcto con la secret key con el fin de denegar o dejar continuar la transacción
+
+### Ciclo de vida
+
+![https://enmilocalfunciona.io/content/images/2018/01/jwt-workflow.png](https://github.com/giovany79/images/blob/master/ciclovidajwt.png)
+
+## Proposito JWT
+- Proteger estructuras de datos
+
+Glosario
+
+JWS
+
+JWE
+
+Claims:
+
+Referencias
+https://tools.ietf.org/html/rfc7519
+https://jwt.io/
