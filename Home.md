@@ -24,11 +24,19 @@ Se usa para verificar que el token es válido. Aquí lo importante es el **secre
 
 La aplicación debe garantizar que el token es correcto con la secret key con el fin de denegar o dejar continuar la transacción
 
-### Ciclo de vida
+## Ciclo de vida
 
 ![https://enmilocalfunciona.io/content/images/2018/01/jwt-workflow.png](https://github.com/giovany79/images/blob/master/ciclovidajwt.png)
 
 imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflow.png
+
+### Pasos
+1. El usuario de una aplicacion web/móvil/desktop hace login con sus credenciales en el servidor donde esta publicada el API.
+2. El usuario es validado en el servidor y se crea un nuevo Token JWT (usando nuestro "secret-key") para entregárselo al usuario.
+3. El servidor retorna el JWT firmado que contiene los datos/claims referentes al usuario y caducidad del Token.
+4. El cliente/browser almacena el JWT para su uso y lo envia en cada petición mediante "Authorization: Bearer ".
+5. El servidor verifica la firma del Token, su caducidad y comprueba si usuario tiene permisos al recurso leyendo los datos del payload.
+6. El servidor responde al cliente la petición una vez ha confirmado el Token y los permisos del usuario son correctos.
 
 ## Proposito JWT
 - Proteger estructuras de datos
