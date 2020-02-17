@@ -11,6 +11,12 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4
 
 ## Header
 Indica el algoritmo y el tipo de token
+```json
+{
+    "typ": "JWT"
+    "alg": "H256"
+}
+```
 
 ## Payload
 Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
