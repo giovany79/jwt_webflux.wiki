@@ -37,6 +37,17 @@ imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflo
 5. El servidor verifica la firma del Token, su caducidad y comprueba si usuario tiene permisos al recurso leyendo los datos del payload.
 6. El servidor responde al cliente la petición una vez ha confirmado el Token y los permisos del usuario son correctos.
 
+### Notas
+- Se usa "Authorization: Bearer " como la forma más común de enviar el token JWT.
+- JWT es muy ligero: podemos codificar gran cantidad de datos sensibles en el payload y pasarlo como una cadena.
+- De esta manera ahorramos mantener el estado del usuario en el servidor y lo delegamos al cliente.
+- Siempre se debe usar https entre el cliente y el servidor
+- Evitamos el uso de las cookies
+- Evita almacenar información sensible del cliente en el servidor. Solo se almacena el secreto
+
+## Librerías JWT
+![](https://github.com/giovany79/images/blob/master/libreriasJWT.png)
+
 ## Proposito JWT
 - Proteger estructuras de datos
 
