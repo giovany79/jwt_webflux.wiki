@@ -27,7 +27,7 @@ Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
 - Fecha creación
 - Identificador de la entidad
 
-````
+```
 {
   "iss": "http://myissuer",
   "exp": "1340819380",
