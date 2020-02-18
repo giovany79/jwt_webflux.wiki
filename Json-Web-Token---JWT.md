@@ -91,9 +91,8 @@ imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflo
 
 JWS(Json Web Signature - RFC7515): Es una forma de autenticar basado en firma. Esto garantiza que la información no ha cambiado
 
-JWE(Json Web Encryption - RFC7516): Es una de las dos posibles formas de los JWT. Es un estandar para intercambio de información encriptada. JWE utiliza encripcion autenticada para ase
+JWE(Json Web Encryption - RFC7516): Es una de las dos posibles formas de los JWT. Es un estandar para intercambio de información encriptada. JWE utiliza encripción autenticada para asegurar la confidencialidad e integridad del texto plano de el encabezado y payload.
 
-JWE utilizes authenticated encryption to ensure the confidentiality and integrity of the plaintext and the integrity of the JWE Protected Header and the JWE AAD
 
 Claims:
 
