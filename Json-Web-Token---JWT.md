@@ -41,7 +41,7 @@ Payload codificado en base 64
 ```
 eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9
 ```
-## Firma
+## Firma (JWS)
 Se usa para verificar que el token es válido. Aquí lo importante es el **secret** el cual es el token con el cual firmamos. La firma asegura que el remitente es quién dice ser y que el mensaje no haya sido modificado en el camino
 
 La aplicación debe garantizar que el token es correcto con la secret key con el fin de denegar o dejar continuar la transacción
@@ -82,14 +82,18 @@ imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflo
 ## Librerías JWT
 ![](https://github.com/giovany79/images/blob/master/libreriasJWT.png)
 
-## Propósito JWT
-- Proteger estructuras de datos
+## Métodos principales JWT
+
+- Generate JWT: Genera un código JWT
+- Validate JWT: Válida un código JWT
 
 # Glosario
 
-JWS
+JWS(Json Web Signature - RFC7515): Es una forma de autenticar basado en firma. Esto garantiza que la información no ha cambiado
 
-JWE
+JWE(Json Web Encryption - RFC7516): Es una de las dos posibles formas de los JWT. Es un estandar para intercambio de información encriptada. JWE utiliza encripcion autenticada para ase
+
+JWE utilizes authenticated encryption to ensure the confidentiality and integrity of the plaintext and the integrity of the JWE Protected Header and the JWE AAD
 
 Claims:
 
