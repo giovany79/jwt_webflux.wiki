@@ -73,7 +73,7 @@ imagen tomada de https://enmilocalfunciona.io/content/images/2018/01/jwt-workflo
 ## Proposito JWT
 - Proteger estructuras de datos
 
-Glosario
+# Glosario
 
 JWS
 
@@ -81,6 +81,6 @@ JWE
 
 Claims:
 
-Referencias
-https://tools.ietf.org/html/rfc7519
-https://jwt.io/
+# Referencias
+- https://tools.ietf.org/html/rfc7519
+- https://jwt.io/
