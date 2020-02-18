@@ -27,6 +27,15 @@ Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
 - Fecha creación
 - Identificador de la entidad
 
+````
+{
+  "iss": "http://myissuer",
+  "exp": "1340819380",
+  "aud": "http://myresource",
+  "sub": "alice",
+  "client": "xyz",
+}
+```
 ## Firma
 Se usa para verificar que el token es válido. Aquí lo importante es el **secret** el cual es el token con el cual firmamos. La firma asegura que el remitente es quién dice ser y que el mensaje no haya sido modificado en el camino
 
