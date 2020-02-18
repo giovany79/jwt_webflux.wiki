@@ -45,6 +45,13 @@ eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9
 Se usa para verificar que el token es válido. Aquí lo importante es el **secret** el cual es el token con el cual firmamos. La firma asegura que el remitente es quién dice ser y que el mensaje no haya sido modificado en el camino
 
 La aplicación debe garantizar que el token es correcto con la secret key con el fin de denegar o dejar continuar la transacción
+```
+HMACSHA256(
+  base64UrlEncode(header) + "." +
+  base64UrlEncode(payload)+ "." +
+  tu-secreto-256
+)
+```
 
 Firma codificada en base 64
 ```
