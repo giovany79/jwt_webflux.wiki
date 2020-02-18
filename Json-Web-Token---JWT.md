@@ -36,6 +36,10 @@ Datos de usuario y claims. Se pueden adicionar los atributos que se quieran
   "client": "xyz",
 }
 ```
+Payload codificado en base 64
+```
+eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9
+```
 ## Firma
 Se usa para verificar que el token es válido. Aquí lo importante es el **secret** el cual es el token con el cual firmamos. La firma asegura que el remitente es quién dice ser y que el mensaje no haya sido modificado en el camino
 
